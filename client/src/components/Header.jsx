@@ -13,7 +13,7 @@ const Header = () => {
     const defaultAddress = user?.savedAddresses?.find(a => a.isDefault);
     const location = defaultAddress 
         ? `${defaultAddress.label}: ${defaultAddress.address}` 
-        : 'Mumbai, Maharashtra';
+        : 'Erode, Tamil Nadu';
         
     const navigate = useNavigate();
 
