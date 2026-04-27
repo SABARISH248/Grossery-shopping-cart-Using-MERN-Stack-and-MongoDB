@@ -92,11 +92,9 @@ const ProfilePage = () => {
         if (!form.name.trim()) return toast.error('Name is required');
         
         try {
-            const res = await axios.put('http://localhost:5001/api/auth/profile', {
+            const res = await api.put('/api/auth/profile', {
                 ...form,
                 savedAddresses: addresses
-            }, {
-                headers: { Authorization: `Bearer ${token}` }
             });
             
             login(res.data.user, token);
